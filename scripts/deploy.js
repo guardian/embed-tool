@@ -26,7 +26,6 @@ module.exports = function deploy() {
     var chalk = require( 'chalk' );
 
     var BUCKET = 'gdn-cdn';
-    var config = require( './config.json' );
 
     var BASE_DIR = path.resolve( '.deploy' );
     var MAX_CONCURRENT_UPLOADS = 8;
